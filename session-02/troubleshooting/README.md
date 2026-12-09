@@ -52,5 +52,5 @@ ssh labuser@192.168.0.61
 
 Output matches the fingerprint 
 
-##Problem solve - SSH initiated
+# Problem solved - SSH initiated
 
