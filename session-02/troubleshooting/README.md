@@ -22,19 +22,27 @@
 Commands I ran: 
 **IN UBUNTU VIRTUAL BOX CONSOLE:**
 
+To confirm that sshd isn't set to 'passwordauthentication' as no
+
+```
+sudo sshd -T | grep -E "password authentication|kbdinteractive|permitrootlogin"
+```
+result: password authentication set to 'yes'
+
+
 To confirm network IP address and interface from within VM
 ```
 ip -br addr
 ```
+result: the IP address is correct
+
 
 To verify cryptographic identity of my server:
 ```
 sudo ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub
 ```
-
-**result**
-the IP address is correct
 the 2nd or 'new'  fingerprint key from the error message is correct
+
 
 **IN MAC TERMINAL**
 
